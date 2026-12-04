@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Mohamed Abdelhady
 
-<!--
-**mohamed-abdelhady-dev/mohamed-abdelhady-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year medical student (MBBCh) at New Mansoura University, Egypt, with hands-on experience in AI training and human feedback.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **AI training** — active contributor on [Prolific](https://www.prolific.com), with experience training AI models on [Outlier](https://outlier.ai) (Scale AI)
+- **Data annotation** — precise, guideline-driven annotation and labeling work
+- **Academic work** — medical studies and hospital training
+
+## Open to work
+
+Paid remote opportunities in AI training, data annotation, and human evaluation. Available to start anytime.
+
+📫 Reach me: zekanahmed@gmail.com
