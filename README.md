@@ -1,10 +1,10 @@
 # Hi, I'm Mohamed Abdelhady
 
-Third-year medical student (MBBCh) at New Mansoura University, Egypt, with hands-on experience in AI training and human feedback.
+Third-year medical student (MBBCh) at New Mansoura University, Egypt, working in AI training and human feedback.
 
 ## What I do
 
-- **AI training** — active contributor on [Prolific](https://www.prolific.com), with experience training AI models on [Outlier](https://outlier.ai) (Scale AI)
+- **AI training & human feedback** — improving AI models through evaluation, feedback, and expert input
 - **Data annotation** — precise, guideline-driven annotation and labeling work
 - **Academic work** — medical studies and hospital training
 
